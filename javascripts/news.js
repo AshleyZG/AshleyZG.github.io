@@ -1,6 +1,7 @@
 const NewsDiv = document.getElementById("news");
 
 const news = [
+    {date: "Dec 2026", content: "Attending the 2026 Summit on Responsible Computing, AI, and Society. See you all in Atlanta!"},
     {date: "Oct 2026", content: "Recognized as a Rising Star in Data Science by the University of Chicago!"},
     {date: "Jul 2026", content: "Editrail is conditionally accepted to UIST 2026! See you all in Detroit!"},
     {date: "Mar 2026", content: "CodeStream is accepted to CHI 2026! See you all in Barcelona!"},
