@@ -24,6 +24,14 @@ const MYNAME = "Ashley Ge Zhang";
  */
 const longPubs = [
     {
+        title: "TeachPilot:  Instructor-Programmable Classifiers for Scalable, Low-Cost AI Feedback in Programming Courses",
+        authors: [MYNAME, "Yue Shen", "Yan Chen", "Steve Oney"],
+        venue: "CHI 2027",
+        abstractHTML: "",
+        // optional
+        imgPath: "./images/TeachPilot.png",
+    },
+    {
         title: "Editrail: Understanding AI Usage by Visualizing Student-AI Interaction in Code",
         authors: [MYNAME, "Yan-Ru Jhou", "Yinuo Yang", "Shamita Rao", "Maryam Arab", "Yan Chen", "Steve Oney"],
         venue: "UIST 2026",
